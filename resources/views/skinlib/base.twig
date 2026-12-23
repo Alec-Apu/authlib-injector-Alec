@@ -2,10 +2,13 @@
 <html lang="{{ locale }}">
   <head>
     {{ include('shared.head') }}
+    <link rel="stylesheet" href="{{ url('/alec/lens/tokens.css') }}">
+    <link rel="stylesheet" href="{{ url('/alec/lens/components.css') }}">
+    <link rel="stylesheet" href="{{ url('/alec/skinlib-theme.css') }}">
     <title>{% block title %}{% endblock %} - {{ site_name }}</title>
   </head>
 
-  <body class="{{ dark_mode ? 'dark-mode' : '' }} hold-transition layout-top-nav">
+  <body class="skinlib-page {% block page_class %}{% endblock %} {{ dark_mode ? 'dark-mode' : '' }} hold-transition layout-top-nav">
     <div class="wrapper">
       <nav class="main-header navbar navbar-expand navbar-{{ navbar_color }} navbar-{{ color_mode }} ml-0">
         <div class="container">
@@ -32,6 +35,7 @@
 
           <div class="navbar-custom-menu">
             <ul class="nav navbar-nav">
+              {{ include('shared.dark-mode') }}
               {% if auth_check() %}
                 <li class="nav-item">
                   <a class="nav-link" href="{{ url('skinlib/upload') }}">
@@ -70,6 +74,7 @@
       </footer>
     </div>
     {% block before_foot %}{% endblock %}
+    <script src="{{ url('/alec/skinlib-interactions.js') }}"></script>
     {{ include('shared.foot') }}
   </body>
 </html>

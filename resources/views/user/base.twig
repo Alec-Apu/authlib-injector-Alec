@@ -2,25 +2,17 @@
 <html lang="{{ locale }}">
   <head>
     {{ include('shared.head') }}
+    {{ include('shared.lattice-styles') }}
     <title>{% block title %}{% endblock %} - {{ site_name }}</title>
   </head>
 
-  <body class="{{ dark_mode ? 'dark-mode' : '' }} hold-transition sidebar-mini">
+  <body class="{{ dark_mode ? 'dark-mode' : '' }} hold-transition sidebar-mini lattice-user lattice-{{ screen.id|default('user') }}">
     <div class="wrapper">
       {{ include('shared.header') }}
       {{ include('shared.sidebar', {scope: 'user'}) }}
       <div class="content-wrapper">
         <div class="content-header">
-          <div class="container-fluid">
-            <div class="d-flex justify-content-between flex-wrap">
-              <div>
-                <h1 class="m-0">{{ block('title') }}</h1>
-              </div>
-              <div>
-                <div class="breadcrumb"></div>
-              </div>
-            </div>
-          </div>
+          {{ include('shared.lattice-hero', {title: block('title')}) }}
         </div>
         <section class="content">
           <div class="container-fluid">
@@ -34,5 +26,6 @@
     </div>
     {% block before_foot %}{% endblock %}
     {{ include('shared.foot') }}
+    <script type="module" src="{{ url('/alec/user-lattice.js') }}"></script>
   </body>
 </html>

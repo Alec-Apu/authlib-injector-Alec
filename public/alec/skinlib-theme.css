@@ -1,0 +1,612 @@
+/* Skin library theme: neutral surfaces with #ff7236 accents. */
+body.skinlib-page.layout-top-nav {
+  --primary: #ff7236;
+  --primary-hover: #ff8652;
+  --primary-light: rgba(255, 114, 54, .1);
+  --primary-gradient: linear-gradient(135deg, #ff8652, #ff7236);
+  --bg-body: #f5f5f5;
+  --bg-surface: #fff;
+  --bg-surface-hover: #fafafa;
+  --text-primary: #202020;
+  --text-secondary: #525252;
+  --text-muted: #666;
+  --border-color: #d4d4d4;
+  --border-light: #e5e5e5;
+  --skin-link: #a83b0a;
+  --skin-selected: #fff0e9;
+  --skin-control: #fff;
+  color: #202020;
+  color-scheme: light;
+}
+
+body.skinlib-page.layout-top-nav.dark-mode {
+  --bg-body: #101010;
+  --bg-surface: #1c1c1c;
+  --bg-surface-hover: #242424;
+  --text-primary: #f0f0f0;
+  --text-secondary: #bdbdbd;
+  --text-muted: #a3a3a3;
+  --border-color: #363636;
+  --border-light: #2b2b2b;
+  --skin-link: #ff7236;
+  --skin-selected: rgba(255, 114, 54, .14);
+  --skin-control: #161616;
+  color: #f0f0f0;
+  color-scheme: dark;
+}
+
+body.skinlib-page.layout-top-nav .main-header.navbar[class*="navbar-"] {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-light) !important;
+  height: auto !important;
+  min-height: 64px;
+}
+
+body.skinlib-page.layout-top-nav .main-header .navbar-brand {
+  background: none !important;
+  color: var(--text-primary) !important;
+  -webkit-text-fill-color: currentColor;
+}
+
+body.skinlib-page.layout-top-nav .main-header .nav-link,
+body.skinlib-page.layout-top-nav .main-header .navbar-custom-menu .nav-link {
+  color: var(--text-secondary) !important;
+}
+
+body.skinlib-page.layout-top-nav .main-header .nav-link:hover {
+  background: var(--skin-selected) !important;
+  color: var(--skin-link) !important;
+}
+
+body.skinlib-page.layout-top-nav .content-header {
+  background: var(--bg-surface) !important;
+  border-color: var(--border-light) !important;
+  color: var(--text-primary) !important;
+}
+
+body.skinlib-page.layout-top-nav .content-header :is(h1,a) {
+  color: var(--text-primary) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.wrapper,.content-wrapper) {
+  background: var(--bg-body) !important;
+  color: var(--text-primary);
+}
+
+body.skinlib-page.layout-top-nav :is(.card,.card-body,.dropdown-menu,.modal-content) {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.card-header,.card-footer,.main-footer) {
+  background: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-light) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.card-title,.card h3,.card h4) {
+  color: var(--text-primary) !important;
+}
+
+body.skinlib-page.layout-top-nav .content-wrapper .card:hover {
+  transform: none;
+}
+
+body.skinlib-page.layout-top-nav :is(a,.text-primary,.text-info) {
+  color: var(--skin-link);
+}
+
+body.skinlib-page.layout-top-nav .text-muted {
+  color: var(--text-muted) !important;
+}
+
+body.skinlib-page.layout-top-nav .main-footer a {
+  color: var(--skin-link) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.input-group,.form-control,.custom-select) {
+  background: var(--skin-control) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav .form-control::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+body.skinlib-page.layout-top-nav .input-group :is(.btn,input) {
+  color: var(--text-primary) !important;
+  background: transparent !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.btn-default,.btn-secondary,.btn-outline-secondary) {
+  color: var(--text-secondary) !important;
+  background: var(--bg-surface-hover) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav .btn-group .btn {
+  color: var(--text-secondary) !important;
+  background: var(--bg-surface) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav .btn-group .btn.active,
+body.skinlib-page.layout-top-nav :is(.btn-primary,.btn-success) {
+  color: #1a1209 !important;
+  background: #ff7236 !important;
+  border-color: #ff7236 !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.btn-outline-primary,.btn-outline-success,.btn-outline-info) {
+  color: var(--skin-link) !important;
+}
+
+body.skinlib-page.layout-top-nav :is(.btn-outline-primary,.btn-outline-success,.btn-outline-info):hover {
+  background: var(--skin-selected) !important;
+  border-color: var(--skin-link) !important;
+}
+
+body.skinlib-page.layout-top-nav .btn-color.bg-green {
+  background: #ff7236 !important;
+  color: #1a1209 !important;
+}
+
+body.skinlib-page.layout-top-nav .badge[class*="bg-"] {
+  color: var(--skin-link) !important;
+  background: var(--skin-selected) !important;
+}
+
+body.skinlib-page.layout-top-nav .dropdown-item {
+  color: var(--text-primary) !important;
+}
+
+body.skinlib-page.layout-top-nav .dropdown-item:hover {
+  background: var(--skin-selected) !important;
+}
+
+body.skinlib-page.layout-top-nav .page-item .page-link {
+  color: var(--text-secondary) !important;
+  background: var(--bg-surface) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.skinlib-page.layout-top-nav .page-item.active .page-link {
+  color: #1a1209 !important;
+  background: #ff7236 !important;
+  border-color: #ff7236 !important;
+}
+
+body.skinlib-page.layout-top-nav .page-item.disabled .page-link {
+  opacity: .45;
+}
+
+body.skinlib-page.layout-top-nav :is(button,a,input,select):focus-visible {
+  outline: 2px solid var(--skin-link) !important;
+  outline-offset: 3px;
+}
+
+body.skinlib-page.layout-top-nav .form-control:focus {
+  box-shadow: 0 0 0 3px rgba(255, 114, 54, .15) !important;
+}
+
+/* Fit the existing fixed-size card component to all available grid columns. */
+body.skinlib-page.layout-top-nav .d-flex.flex-wrap:has(> a[href*="/skinlib/show/"]) {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 24px;
+  padding: 0 16px;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] {
+  margin: 0 !important;
+  min-width: 0;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] > .card {
+  width: 100% !important;
+  max-width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-body {
+  padding: 0 !important;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #ededed;
+}
+
+body.skinlib-page.layout-top-nav.dark-mode a.d-block[href*="/skinlib/show/"] img {
+  background: #d4d4d4;
+}
+
+body.skinlib-page.layout-top-nav #previewer canvas {
+  display: block;
+  max-width: 100%;
+  width: 100% !important;
+  object-fit: contain;
+}
+
+body.skinlib-page.layout-top-nav #previewer .card-footer > .d-flex {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+body.skinlib-page.layout-top-nav #previewer .card-footer .btn {
+  margin-bottom: 8px;
+}
+
+body.skinlib-page.layout-top-nav #side {
+  min-width: 0;
+}
+
+@media (max-width: 767px) {
+  body.skinlib-page.layout-top-nav .main-header.navbar {
+    padding: 8px 12px !important;
+  }
+  body.skinlib-page.layout-top-nav .main-header > .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+  body.skinlib-page.layout-top-nav .main-header .navbar-header {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+  body.skinlib-page.layout-top-nav .main-header .navbar-brand {
+    margin: 0;
+  }
+  body.skinlib-page.layout-top-nav .main-header .collapse.navbar-collapse {
+    display: flex !important;
+    flex: 0 1 auto;
+  }
+  body.skinlib-page.layout-top-nav .main-header .nav-link {
+    padding: 8px !important;
+    min-height: 40px;
+  }
+  body.skinlib-page.layout-top-nav .main-header .navbar-nav {
+    flex-direction: row;
+  }
+  body.skinlib-page.layout-top-nav .main-header .navbar-custom-menu {
+    margin-left: auto;
+    flex: 0 1 auto;
+  }
+  body.skinlib-page.layout-top-nav .main-header .dropdown-menu {
+    position: absolute;
+    right: 0;
+    left: auto;
+    max-width: calc(100vw - 24px);
+  }
+  body.skinlib-page.layout-top-nav .content .container-fluid {
+    padding: 0 8px;
+  }
+  body.skinlib-page.layout-top-nav .d-flex.flex-wrap:has(> a[href*="/skinlib/show/"]) {
+    gap: 12px;
+    padding: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body.skinlib-page.layout-top-nav .card-footer {
+    padding: 12px;
+  }
+  body.skinlib-page.layout-top-nav #previewer canvas {
+    height: 380px !important;
+  }
+  body.skinlib-page.layout-top-nav .input-group {
+    width: 100% !important;
+    max-width: none;
+  }
+  body.skinlib-page.layout-top-nav .btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 12px;
+  }
+  body.skinlib-page.layout-top-nav .btn-group .btn {
+    flex: 1 1 auto;
+    min-height: 40px;
+  }
+  body.skinlib-page.layout-top-nav .form-group:has(.btn-group) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  body.skinlib-page.layout-top-nav .d-none.d-sm-block:has(> .btn-group) {
+    display: block !important;
+  }
+  body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-footer {
+    padding: 8px;
+  }
+  body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-footer .badge {
+    max-width: 64px;
+  }
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-footer > .d-flex:last-child {
+  align-items: center;
+  gap: 6px;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-footer > .d-flex:last-child > .d-flex {
+  min-width: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .badge {
+  display: inline-block;
+  flex: 0 1 auto;
+  height: auto;
+  min-height: 0;
+  padding: 3px 6px;
+  font-size: 11px;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-footer > .d-flex:last-child > a {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Let filter popovers escape the rounded search field without clipping. */
+body.skinlib-page.layout-top-nav .input-group {
+  overflow: visible;
+}
+
+body.skinlib-page.layout-top-nav .input-group:focus-within {
+  z-index: 20;
+}
+
+body.skinlib-page.layout-top-nav .input-group-prepend {
+  position: relative;
+}
+
+body.skinlib-page.layout-top-nav .input-group-prepend > .btn {
+  border-radius: 15px 0 0 15px !important;
+}
+
+body.skinlib-page.layout-top-nav .input-group-append > .btn:last-child {
+  border-radius: 0 15px 15px 0 !important;
+}
+
+body.skinlib-page.layout-top-nav .input-group-append > .skinlib-reset {
+  padding: 0 10px !important;
+  border-left: none !important;
+  font-size: 1.1rem;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-reset[hidden] {
+  display: none !important;
+}
+
+body.skinlib-page.layout-top-nav .input-group .dropdown-menu {
+  z-index: 1060;
+  min-width: 160px;
+}
+
+body.skinlib-page.layout-top-nav .input-group .dropdown-item {
+  border-radius: 8px !important;
+}
+
+body.skinlib-page.layout-top-nav .input-group .dropdown-item:hover,
+body.skinlib-page.layout-top-nav .input-group .dropdown-item:focus {
+  color: var(--skin-link) !important;
+  background: var(--skin-selected) !important;
+}
+
+/* Popper owns transform for positioning; animate opacity only. */
+@keyframes skinlibDropdownFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body.skinlib-page.layout-top-nav .input-group .dropdown-menu {
+  animation: skinlibDropdownFade 120ms ease-out !important;
+  transition: opacity 120ms ease-out !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.skinlib-page.layout-top-nav .input-group .dropdown-menu {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Shared Lens Dock and checkmark-free Choice for library filters. */
+body.skinlib-page.layout-top-nav .skinlib-native-toolbar {
+  display: none !important;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls {
+  --lg-color-text: var(--text-primary);
+  --lg-color-focus: var(--skin-link);
+  --lg-font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 366px;
+  max-width: 100%;
+  padding: 4px;
+  border-radius: 28px;
+  background: var(--bg-surface) !important;
+  color: var(--text-primary);
+  overflow: visible;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-canvas {
+  border-radius: 28px;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-dock {
+  width: 232px;
+  flex: 0 1 232px;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-segment-bar {
+  border-radius: 999px;
+  padding: 4px;
+  border: 1px solid var(--border-color);
+  background: rgba(128, 128, 128, .08);
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-segment-option {
+  min-height: 44px;
+  padding: 8px 12px;
+  flex-direction: row;
+  font-size: 13px !important;
+  color: var(--text-secondary) !important;
+  opacity: 1;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-segment-option[aria-current] {
+  color: var(--skin-link) !important;
+  font-weight: 600;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-segment-indicator {
+  height: calc(100% - 8px);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 114, 54, .35);
+  background: rgba(255, 114, 54, .08);
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-choice {
+  flex-shrink: 0;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--text-secondary) !important;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-choice[aria-pressed=true] {
+  color: var(--skin-link) !important;
+  border-color: #ff7236;
+  background: var(--skin-selected) !important;
+  outline: none;
+}
+
+body.skinlib-page.layout-top-nav.dark-mode .skinlib-lens-controls.fallback .lg-choice {
+  background: var(--bg-surface-hover);
+}
+
+body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-choice:hover {
+  border-color: var(--skin-link);
+}
+
+@media (max-width: 767px) {
+  body.skinlib-page.layout-top-nav .skinlib-lens-controls {
+    width: 100%;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-dock {
+    flex: 1 1 auto;
+    width: auto;
+  }
+  body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-segment-option {
+    padding-inline: 4px;
+  }
+  body.skinlib-page.layout-top-nav .skinlib-lens-controls .lg-choice {
+    padding: 0 12px;
+  }
+}
+
+/* Keep results readable while the list refreshes. */
+body.skinlib-page.layout-top-nav .content > .card > .overlay {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  pointer-events: none;
+  border-radius: inherit;
+  display: block;
+  opacity: 1 !important;
+  z-index: 30;
+}
+
+body.skinlib-page.layout-top-nav .content > .card > .overlay > * {
+  display: none !important;
+}
+
+body.skinlib-page.layout-top-nav .content > .card > .overlay::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, #ff7236 45%, transparent 75%);
+  background-size: 200% 100%;
+  opacity: 0;
+  animation: skinlibLoadingReveal .15s ease .2s forwards, skinlibLoadingTravel 1.4s linear .2s infinite;
+}
+
+@keyframes skinlibLoadingReveal {
+  to {
+    opacity: .85;
+  }
+}
+
+@keyframes skinlibLoadingTravel {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+/* Do not show an empty result message underneath an active initial request. */
+body.skinlib-page.layout-top-nav .content > .card:has(> .overlay) > .card-body > p.text-center {
+  visibility: hidden;
+}
+
+body.skinlib-page.layout-top-nav .content > .card:has(> .overlay) {
+  cursor: progress;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.skinlib-page.layout-top-nav .content > .card > .overlay::after {
+    animation: skinlibLoadingReveal .15s ease .2s forwards;
+    background: #ff7236;
+  }
+}
+
+/* The list toolbar already provides context; remove its redundant title strip. */
+body.skinlib-page.skinlib-list.layout-top-nav .content-wrapper > .container > .content-header {
+  display: none !important;
+}
+
+body.skinlib-page.skinlib-list.layout-top-nav .content-wrapper > .container > .content {
+  padding-top: 24px;
+}
+
+@media (max-width: 767px) {
+  body.skinlib-page.skinlib-list.layout-top-nav .content-wrapper > .container > .content {
+    padding-top: 16px;
+  }
+}
+
+/* The enclosing results card must not magnify every nested preview. */
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"] .card-img-top {
+  transform: none;
+}
+
+body.skinlib-page.layout-top-nav a.d-block[href*="/skinlib/show/"]:hover .card-img-top {
+  transform: scale(1.03);
+}

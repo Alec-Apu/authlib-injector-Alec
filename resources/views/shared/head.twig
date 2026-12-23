@@ -14,6 +14,11 @@
 <script src="{{ url('/meta.js') }}"></script>
 <link rel="stylesheet" href="https://unpkg.com/@fortawesome/fontawesome-free@5.15.4/css/all.min.css" crossorigin>
 {{ include('assets.style', ignore_missing = true) }}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="{{ url('/alec/custom.css') }}">
+<style>:root { --alec-home-image: url("{{ url('/app/alec-home-20261129.jpg') }}"); }</style>
 {% for link in links %}
   <link{% for attribute, value in link %} {{ attribute }}="{{ value|raw }}"{% endfor %}>
 {% endfor %}
@@ -24,7 +29,3 @@
   <style>{{ inline_css|striptags|raw }}</style>
 {% endif %}
 {{ extra_head|join('\n')|raw }}
-
-<!-- Alec theme: adapted from publicly delivered Blessing Skin theme styles. -->
-<link rel="stylesheet" href="{{ url('/app/alec-theme.css') }}?v=20261021-1">
-<style>:root { --alec-home-image: url("{{ url('/app/bg.webp') }}"); }</style>

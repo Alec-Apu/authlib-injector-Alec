@@ -1,3 +1,7 @@
 {% extends 'user.base' %}
+{% set screen = {
+  id: 'oauth', number: '06', wordmark: 'OAUTH',
+  subtitle: '管理 OAuth2 应用与授权接入。'
+} %}
 
 {% block title %}{{ trans('general.oauth-manage') }}{% endblock %}

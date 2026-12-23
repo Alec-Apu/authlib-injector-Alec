@@ -1,2 +1,8 @@
-*
-!.gitignore
+/*
+!/.gitignore
+!/yggdrasil-api/
+/yggdrasil-api/*
+!/yggdrasil-api/assets/
+/yggdrasil-api/assets/*
+!/yggdrasil-api/assets/dnd.js
+!/yggdrasil-api/assets/config.js

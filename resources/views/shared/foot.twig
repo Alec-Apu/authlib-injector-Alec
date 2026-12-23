@@ -1,5 +1,7 @@
 <script src="{{ i18n }}" crossorigin="anonymous"></script>
-{{ include('assets.app', ignore_missing = true) }}
+{% if not standalone_registration|default(false) %}
+  {{ include('assets.app', ignore_missing = true) }}
+{% endif %}
 {% for script in scripts %}
   <script{% for attribute, value in script %} {{ attribute }}="{{ value }}"{% endfor %}></script>
 {% endfor %}

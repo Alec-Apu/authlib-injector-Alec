@@ -1,4 +1,8 @@
 {% extends 'user.base' %}
+{% set screen = {
+  id: 'report', number: '04', wordmark: 'REPORTS',
+  subtitle: '查看已提交的举报与处理进度。'
+} %}
 
 {% block title %}{{ trans('general.my-reports') }}{% endblock %}
 

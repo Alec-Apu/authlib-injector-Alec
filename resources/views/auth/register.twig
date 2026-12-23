@@ -1,4 +1,6 @@
 {% extends 'auth.base' %}
+{# The invitation form has its own submit handler and no React mount point. #}
+{% set standalone_registration = 'auth.rows.register.form' in rows %}
 
 {% block title %}{{ trans('auth.register.title') }}{% endblock %}
 

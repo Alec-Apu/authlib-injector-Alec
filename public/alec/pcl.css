@@ -1,0 +1,29 @@
+* { box-sizing:border-box }
+body { margin:0; color:white; font:15px/1.7 Inter,system-ui,'Microsoft YaHei',sans-serif; background:#14212b; }
+body::before { content:''; z-index:-1; position:fixed; inset:0; background:linear-gradient(#09152355,#0915239e),url('/app/alec-home-20261129.jpg') center/cover; }
+nav,section,footer { border:1px solid #ffffff52; background:linear-gradient(145deg,#15213180,#0c182f8a); backdrop-filter:blur(16px) saturate(1.25); box-shadow:0 12px 36px #08132426,inset 0 1px 1px #ffffff60; }
+nav,footer,button,.button { border-radius:99px; }
+nav { display:flex; gap:clamp(12px,3vw,32px); align-items:center; width:min(1200px,100% - 32px); margin:24px auto; padding:16px 26px; }
+nav a:first-child { font-size:1.08em; font-weight:750; margin-right:auto; }
+a { color:inherit; text-decoration:none; }
+a:hover,li a { text-decoration:underline; text-underline-offset:4px; }
+main { width:min(780px,100% - 32px); margin:auto; }
+header { margin:clamp(40px,7vh,100px) auto 44px; text-align:center; text-shadow:0 3px 16px #0915239e; }
+small { font-weight:600; letter-spacing:.18em; }
+h1 { font-size:clamp(50px,6.2vw,92px); letter-spacing:-.05em; line-height:1.15; margin:14px auto; }
+.actions,.endpoint { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:22px; margin-top:24px; }
+button,.button { color:#fff; font:inherit; cursor:pointer; border:1px solid #ffffff85; padding:10px 24px; background:#ffffff20; box-shadow:inset 0 1px 1px #ffffff60; backdrop-filter:blur(10px); }
+button:hover,.button:hover { background:#ffffff36; text-decoration:none; }
+section { border-radius:28px; padding:clamp(20px,4vw,36px); }
+h2 { margin:0; font-size:24px; }
+section p { margin:6px 0; }
+.endpoint { gap:12px; justify-content:space-between; padding:10px 12px 10px 20px; border-radius:20px; background:#07102266; }
+code { overflow-wrap:anywhere; user-select:all; }
+ol { padding-left:1.35em; margin:20px 0 0; }
+li+li { margin-top:8px; }
+footer { width:fit-content; margin:36px auto 20px; padding:7px 18px; font-size:13px; }
+@media (max-width:620px) {
+  nav { font-size:13px; padding:14px 16px; }
+  .endpoint { padding:16px; }
+  button { width:100%; }
+}

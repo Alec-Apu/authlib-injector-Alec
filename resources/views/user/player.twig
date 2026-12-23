@@ -1,4 +1,8 @@
 {% extends 'user.base' %}
+{% set screen = {
+  id: 'player', number: '03', wordmark: 'PLAYERS',
+  subtitle: '管理游戏角色，为每个身份搭配专属材质。'
+} %}
 
 {% block title %}{{ trans('general.player-manage') }}{% endblock %}
 

@@ -12,3 +12,4 @@
 *.key
 /backups/
 /node_modules/
+__pycache__/

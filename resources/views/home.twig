@@ -8,9 +8,12 @@
       .home-page-background { background-image: url('{{ home_pic_url }}'); }
     </style>
     {{ include('assets.home-css', ignore_missing = true) }}
+    <link rel="stylesheet" href="{{ url('/alec/lens/tokens.css') }}">
+    <link rel="stylesheet" href="{{ url('/alec/lens/components.css') }}">
+    <link rel="stylesheet" href="{{ url('/alec/welcome-lens.css') }}">
   </head>
 
-  <body class="home-page hold-transition layout-top-nav">
+  <body class="home-page home-lens hold-transition layout-top-nav">
     <div class="home-page-background" aria-hidden="true"></div>
     <div class="hp-wrapper">
       <nav class="home-glass-nav navbar navbar-expand fixed-top navbar-{{ navbar_color }} navbar-{{ color_mode }}
@@ -27,8 +30,12 @@
                 <a class="nav-link" href="{{ url('skinlib') }}">{{ trans('general.skinlib') }}</a>
               </li>
 
-              <li class="nav-item">
+              <li class="nav-item d-none d-md-block">
                 <a class="nav-link" href="{{ url('pcl.html') }}">PCL 下载</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="{{ url('pcl.html') }}#auth"><span class="d-md-none">PCL</span>第三方验证</a>
               </li>
 
               {{ include('shared.languages') }}
@@ -96,7 +103,6 @@
               </div>
             </div>
           </div>
-          <br>
         </div>
       </div>
       <div id="footer-wrap">
@@ -130,6 +136,7 @@
     </script>
     {{ include('assets.home', ignore_missing = true) }}
     {{ include('shared.foot') }}
+    <script type="module" src="{{ url('/alec/welcome-lens.js') }}"></script>
   </body>
 </html>
 

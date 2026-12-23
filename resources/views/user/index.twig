@@ -1,4 +1,8 @@
 {% extends 'user.base' %}
+{% set screen = {
+  id: 'dashboard', number: '01', wordmark: 'HELLO PLAYER',
+  subtitle: '欢迎回来，' ~ (auth_user().nickname ?: '玩家') ~ '。从这里开始你的下一次冒险。'
+} %}
 
 {% block title %}{{ trans('general.dashboard') }}{% endblock %}
 

@@ -1,0 +1,61 @@
+.auth-page.login-page {
+  height: auto;
+  min-height: 100svh;
+}
+
+.auth-page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: var(--alec-home-image) center / cover no-repeat;
+}
+
+.auth-page-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(109, 220, 255, 0.1), transparent 34%),
+    radial-gradient(circle at 82% 70%, rgba(139, 92, 246, 0.16), transparent 38%),
+    linear-gradient(180deg, rgba(4, 12, 24, 0.18), rgba(4, 12, 24, 0.52));
+}
+
+.auth-page .login-card-body > p:not(.login-box-msg),
+.auth-page #invite-register {
+  color: #f1f5f9;
+}
+
+.auth-page #invite-register .form-control {
+  min-height: 44px;
+  background: rgba(0, 0, 0, 0.38) !important;
+  border-radius: 0.9rem !important;
+}
+
+.auth-page #invite-register .form-control:focus {
+  background: rgba(0, 0, 0, 0.52) !important;
+  outline: 2px solid #a5b4fc !important;
+  outline-offset: 2px;
+}
+
+.auth-page #invite-captcha-img {
+  max-width: 100%;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.auth-page #invite-message {
+  color: #fda4af !important;
+}
+
+.auth-page #invite-register a {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-page .login-logo,
+  .auth-page .login-glass-card,
+  .auth-page .login-glass-card * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

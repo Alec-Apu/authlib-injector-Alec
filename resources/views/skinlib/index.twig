@@ -2,6 +2,8 @@
 
 {% block title %}{{ trans('general.skinlib') }}{% endblock %}
 
+{% block page_class %}skinlib-list{% endblock %}
+
 {% block content %}
   <div class="content-wrapper"></div>
 {% endblock %}
@@ -10,4 +12,5 @@
   <script id="blessing-extra" type="application/json">
     {{ {currentUid: auth_user().uid}|json_encode|raw }}
   </script>
+  <script type="module" src="{{ url('/alec/skinlib-lens-controls.js') }}"></script>
 {% endblock %}

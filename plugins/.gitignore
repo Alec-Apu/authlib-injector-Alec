@@ -1,2 +1,5 @@
-*
-!.gitignore
+/*
+!/.gitignore
+!/yggdrasil-api/
+node_modules/
+vendor/

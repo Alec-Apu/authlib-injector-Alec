@@ -1,0 +1,11 @@
+<div class="lattice-hero">
+  <div>
+    <p class="lattice-eyebrow">{{ screen.section|default('USER CONSOLE') }} / {{ screen.number|default('01') }}</p>
+    <h1>{{ title }}</h1>
+    {% if screen.subtitle is defined %}<p>{{ screen.subtitle }}</p>{% endif %}
+  </div>
+  <div class="lattice-hero-art" aria-hidden="true">
+    <span class="lattice-wordmark">{{ screen.wordmark|default('HELLO PLAYER') }}</span>
+    <small>{{ screen.caption|default('YOUR IDENTITY. YOUR WORLD.') }}</small>
+  </div>
+</div>
